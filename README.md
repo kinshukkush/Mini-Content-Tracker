@@ -1,51 +1,134 @@
-# Mini Content Tracker
+<div align="center">
 
-A full-stack, aesthetically immersive web application designed for researching, browsing, storing, and organizing HackerNews articles alongside custom visual assets.
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:1a1a2e,100:16213e&height=200&section=header&text=Mini%20Content%20Tracker&fontSize=48&fontColor=c9d1d9&fontAlignY=55&desc=Your%20personal%20research%20scratchpad%20%E2%80%94%20powered%20by%20HackerNews%20%2B%20SQLite&descAlignY=75&descSize=16&animation=fadeIn" width="100%" alt="Header"/>
+
+<br/>
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=🔍+Search+HackerNews+in+Real+Time;📚+Store+%26+Filter+Articles+Locally;🖼️+Upload+%26+Tag+Reference+Images;⚡+Full-Stack+in+Under+1+Hour" alt="Feature Highlights" />
+
+</div>
 
 ---
 
-## 1. Project Purpose & Overview
-**Why does this exist?**
-During research phases or deep technical learning, developers often bounce between reading articles on HackerNews and taking screenshots/finding architectural diagrams. This project serves as a **unified, consolidated hub** where you can:
-1. Search Algolia's HackerNews database and seamlessly save interesting reads to your own local database without cluttering your browser bookmarks.
-2. Upload, tag, and securely store local images (like technical diagrams or mockups) that relate to your research.
+## 📌 The Challenge
 
-By keeping these assets under one local dashboard with a sleek, premium UI, the "Mini Content Tracker" prevents context switching and ensures valuable knowledge isn't lost in a sea of tabs.
+> **Interview Challenge: Mini Content Tracker**
+> ⏱️ Time Limit: 1 Hour | 🤖 AI Tools: Allowed & Encouraged
 
-## 2. Tech Stack
-**Frontend:**
-- **React (via Vite)**: Fast development environment and optimized production builds.
-- **TypeScript**: Ensuring type safety across the board.
-- **Lucide React**: For sharp, consistent, modern iconography.
-- **Vanilla CSS**: A custom-built, premium glassmorphic UI system utilizing CSS variables, flexbox/grid layouts, and native keyframe animations, specifically avoiding the bloat of external CSS libraries.
+This project was built as a timed full-stack engineering challenge. The goal was not pixel-perfect UI — it was to demonstrate how I **think, design, and leverage AI** to ship a working product end-to-end, fast.
 
-**Backend:**
-- **Node.js & Express**: A lightweight, robust REST API.
-- **SQLite (`better-sqlite3`)**: Synchronous, high-performance local database storing your articles and image metadata seamlessly.
-- **Multer**: Handling multipart form data for reliable local image uploads.
+**Acceptance Criteria:**
+1. ✅ Run backend + frontend with clear README instructions
+2. ✅ Search "rust" in Tab 1 — results appear and persist to SQLite
+3. ✅ Switch to Tab 2 — see results, filter with search box
+4. ✅ Switch to Tab 3 — upload an image with title/source/tags, see it appear
+5. ✅ Restart the server — all data and images are still there
 
-## 3. Features
-- **Live HackerNews Search**: Hooks into the Algolia HN API. Searches automatically save unique articles to your SQLite DB to prevent duplicate logging.
-- **Browse & Filter**: A dedicated tab to view all historically searched and stored articles, filterable instantly via a client-side search.
-- **Image Repository**: Upload local image files. The system safely stores the file in `/uploads` and indexes its metadata (Title, Source/Author, Tags, Timestamp) in SQLite.
-- **Premium UI/UX**: Features an immersive dark mode gradient background, frosted glass (glassmorphism) cards, slide-up animations, and subtle micro-interactions to create a 'Wow' factor.
+---
 
-## 4. Folder Structure
+## 🧭 Project Purpose & Overview
+
+During research phases or deep technical learning, developers constantly bounce between reading HackerNews articles, taking screenshots of architectural diagrams, and bookmarking reference images — all spread across different tabs and apps.
+
+**Mini Content Tracker** is a **unified, consolidated research scratchpad** where you can:
+
+- 🔍 Search Algolia's HackerNews API and save articles to a local SQLite database
+- 📋 Browse and filter all previously collected articles in one place
+- 🖼️ Upload and tag local images (diagrams, mockups, references) with searchable metadata
+- 🧠 Keep your research context intact — no more lost tabs or scattered bookmarks
+
+---
+
+## 🛠️ Tech Stack
+
+<table>
+<thead>
+<tr><th>Layer</th><th>Technology</th><th>Why</th></tr>
+</thead>
+<tbody>
+<tr>
+  <td><b>Frontend Framework</b></td>
+  <td>React + Vite</td>
+  <td>Fast HMR, optimized production builds</td>
+</tr>
+<tr>
+  <td><b>Language</b></td>
+  <td>TypeScript</td>
+  <td>Type safety across all components and API calls</td>
+</tr>
+<tr>
+  <td><b>Icons</b></td>
+  <td>Lucide React</td>
+  <td>Sharp, consistent, modern iconography</td>
+</tr>
+<tr>
+  <td><b>Styling</b></td>
+  <td>Vanilla CSS</td>
+  <td>Bespoke glassmorphic system; zero library bloat</td>
+</tr>
+<tr>
+  <td><b>Backend</b></td>
+  <td>Node.js + Express</td>
+  <td>Lightweight, robust REST API</td>
+</tr>
+<tr>
+  <td><b>Database</b></td>
+  <td>SQLite (better-sqlite3)</td>
+  <td>Zero-setup, synchronous, no async ceremony</td>
+</tr>
+<tr>
+  <td><b>File Uploads</b></td>
+  <td>Multer</td>
+  <td>Reliable multipart/form-data handling</td>
+</tr>
+</tbody>
+</table>
+
+---
+
+## ✨ Features
+
+| Feature | Description |
+|---|---|
+| 🔎 **Live HN Search** | Hits the Algolia HN API; auto-deduplicates results in SQLite |
+| 📁 **Browse & Filter** | Client-side instant search across all stored articles |
+| 🖼️ **Image Repository** | Upload files + metadata; persisted to `/uploads` and SQLite |
+| 🎨 **Premium UI/UX** | Dark mode, glassmorphic cards, slide-up animations, micro-interactions |
+| 💾 **Persistent Storage** | All data survives server restarts — SQLite + local filesystem |
+| ♻️ **Reusable Components** | Single `Card` component renders both articles and image uploads |
+
+---
+
+## 🗂️ Folder Structure
+
 ```text
-.
+Mini-Content-Tracker/
 ├── backend/
 │   ├── src/
-│   │   ├── db.ts           # SQLite initialization and schema execution
-│   │   ├── routes.ts       # Express API routes (Search, Articles, Images)
-│   │   └── server.ts       # Express app entrypoint and static file serving
-│   ├── uploads/            # Local storage for physical image files
+│   │   ├── db.ts           # SQLite init, schema creation, table definitions
+│   │   ├── routes.ts       # Express routes: /search, /articles, /images
+│   │   └── server.ts       # App entrypoint, static file serving, middleware
+│   ├── uploads/            # Physical image files stored here
 │   ├── package.json
 │   └── tsconfig.json
 ├── frontend/
 │   ├── src/
-│   │   ├── components/     # React components (Card, SearchTab, ArticlesTab, ImagesTab)
-│   │   ├── App.tsx         # Main entry point and animated Tab state routing
-│   │   ├── index.css       # Core design system and keyframe animations
+│   │   ├── components/
+│   │   │   ├── Card.tsx         # Dynamic card (article OR image, same component)
+│   │   │   ├── SearchTab.tsx    # Tab 1 — HN keyword search
+│   │   │   ├── ArticlesTab.tsx  # Tab 2 — Stored articles + filter
+│   │   │   └── ImagesTab.tsx    # Tab 3 — Upload form + image gallery
+│   │   ├── App.tsx         # Root: tab state routing + animated transitions
+│   │   ├── index.css       # Design system, CSS variables, keyframes
 │   │   └── main.tsx        # React mount point
 │   ├── package.json
 │   └── vite.config.ts
@@ -53,80 +136,54 @@ By keeping these assets under one local dashboard with a sleek, premium UI, the 
 └── README.md
 ```
 
-## 5. Setup Instructions
+---
 
-### Backend Setup:
+## 🚀 Setup & Running
+
+> **Prerequisites:** Node.js ≥ 18 installed on your machine.
+
+### Step 1 — Clone the Repository
+
+```bash
+git clone https://github.com/kinshukkush/Mini-Content-Tracker.git
+cd Mini-Content-Tracker
+```
+
+### Step 2 — Start the Backend
+
 ```bash
 cd backend
 npm install
 npm run dev
 ```
-*Note: The backend runs on `http://localhost:5000` by default and will auto-generate the `database.sqlite` file and the `uploads/` folder upon start.*
 
-### Frontend Setup:
+> ✅ Backend runs at `http://localhost:5000`
+> ✅ Auto-generates `database.sqlite` and `uploads/` folder on first start
+
+### Step 3 — Start the Frontend
+
 ```bash
+# In a new terminal tab
 cd frontend
 npm install
 npm run dev
 ```
-*Note: The frontend runs on `http://localhost:5173`.*
 
-## 6. How to Use
-1. Ensure both the backend and frontend development servers are running.
-2. Open your browser to the local frontend URL.
-3. Use the **Search HN** tab to lookup keywords (e.g., "React", "AI"); results will be displayed and simultaneously saved to your local database.
-4. Switch to the **Stored Articles** tab to browse through previously searched articles. Filter them easily by typing in the input box.
-5. In the **Images** tab, use the premium upload form to attach a local file with metadata, which will instantly animate into the gallery below.
+> ✅ Frontend runs at `http://localhost:5173`
 
-## 7. API Endpoints
+### Step 4 — Open in Browser
 
-- `GET /api/search?query=<keyword>`: Fetches from Algolia HN API and saves unique articles to DB.
-- `GET /api/articles?search=<optional>`: Returns stored articles, optionally filtered by `title` or `author`.
-- `POST /api/images`: Accepts `multipart/form-data` with `file`, `title`, `source`, `tags`. Saves file to `/uploads` and metadata to DB.
-- `GET /api/images`: Returns a list of all uploaded image records.
-
-## 8. Design decisions worth flagging
-- **Minimal, Hand-Crafted CSS**: Built a bespoke CSS framework utilizing CSS variables and standard flexbox/grid to keep the bundle small, strictly avoiding "AI-generated glassmorphism" or overly complex themes as per requirements.
-- **`better-sqlite3`**: Chosen for its synchronous, high-performance API which drastically simplifies database queries in Node.js without needing extensive async/await wrapper logic.
-- **Component Reusability**: The `Card` component is highly dynamic, rendering conditionally based on whether it is displaying a text-based HN article or a visual image upload, perfectly mirroring Tab 2 and Tab 3 layouts.
-
-## 9. What I'd do with another hour
-- Implement robust server-side pagination for infinite scrolling through large numbers of stored articles.
-- Add client-side image compression (e.g., using Canvas API) before sending files to the server to save disk space.
-- Write a comprehensive test suite (Jest + React Testing Library) for both the UI components and the backend route handlers.
+Navigate to `http://localhost:5173` and you're live.
 
 ---
 
-## 👨‍💻 Developer
+## 📡 API Endpoints
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+| Method | Endpoint | Description |
+|---|---|---|
+| `GET` | `/api/search?query=<keyword>` | Hits Algolia HN API, saves unique results to SQLite, returns hits |
+| `GET` | `/api/articles?search=<optional>` | Returns all stored articles; optional title/author filter |
+| `POST` | `/api/images` | Accepts `multipart/form-data`: `file`, `title`, `source`, `tags` |
+| `GET` | `/api/images` | Returns all uploaded image metadata records |
 
-<div align="center">
-
-### **Kinshuk Saxena**
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=6c63ff&center=true&vCenter=true&width=500&lines=Frontend+Developer;HTML+%7C+CSS+%7C+JavaScript+Enthusiast;React+%7C+Next.js+%7C+TypeScript;AI+%2B+ML+Enthusiast+%F0%9F%8E%B5;Always+Learning+%F0%9F%9A%80" alt="Typing SVG" />
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-kinshukkush-181717?style=for-the-badge&logo=github)](https://github.com/kinshukkush)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-kinshuk--saxena-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/kinshuk-saxena-/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-6c63ff?style=for-the-badge&logo=google-chrome&logoColor=white)](https://portfolio-frontend-mu-snowy.vercel.app/)
-[![Email](https://img.shields.io/badge/Email-kinshuksaxena3%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kinshuksaxena3@gmail.com)
-[![Phone](https://img.shields.io/badge/Phone-%2B91%209057538521-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+919057538521)
-
-<br/>
-
-**Made with ❤️ and passion for education by Kinshuk Saxena**
-
-⭐ **Star this repo if you found it helpful!** ⭐
-
-<a href="https://github.com/kinshukkush">
-  <img src="https://img.shields.io/github/followers/kinshukkush?style=social" alt="GitHub Followers"/>
-</a>
-
-</div>
-
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=16&pause=1000&color=6c63ff&center=true&vCenter=true&width=500&lines=Transforming+Education+with+AI+%26+Spaced+Repetition" alt="Footer" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=000000:0d1b4b&height=150&section=footer&animation=fadeIn" width="100%" alt="Footer" />
+**External API used:**
