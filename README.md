@@ -13,7 +13,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=🔍+Search+HackerNews+in+Real+Time;📚+Store+%26+Filter+Articles+Locally;🖼️+Upload+%26+Tag+Reference+Images;⚡+Full-Stack+in+Under+1+Hour" alt="Feature Highlights" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;pause=1000&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=%F0%9F%94%8D+Search+HackerNews+in+Real+Time;%F0%9F%93%9A+Store+%26+Filter+Articles+Locally;%F0%9F%96%BC%EF%B8%8F+Upload+%26+Tag+Reference+Images;%E2%9A%A1+Full-Stack+in+Under+1+Hour" alt="Feature Highlights" />
 
 </div>
 
