@@ -1,0 +1,36 @@
+import Database from 'better-sqlite3';
+import path from 'path';
+
+const dbPath = path.resolve(__dirname, '../database.sqlite');
+const db = new Database(dbPath);
+
+// Initialize Database Schema
+const initDb = () => {
+  db.exec(`
+    CREATE TABLE IF NOT EXISTS articles (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      object_id TEXT UNIQUE,
+      title TEXT,
+      url TEXT,
+      author TEXT,
+      points INTEGER,
+      num_comments INTEGER,
+      created_at TEXT,
+      fetched_keyword TEXT,
+      fetched_at TEXT
+    );
+
+    CREATE TABLE IF NOT EXISTS images (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      title TEXT,
+      source TEXT,
+      tags TEXT,
+      file_path TEXT,
+      uploaded_at TEXT
+    );
+  `);
+};
+
+initDb();
+
+export default db;
